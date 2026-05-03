@@ -18,6 +18,7 @@ ALLOWED_HOSTS = env.list("ALLOWED_HOSTS")
 # Application definition
 
 INSTALLED_APPS = [
+    "allauth_ui",
     "accounts.apps.AccountsConfig",
     "allauth",
     "allauth.account",
@@ -28,6 +29,10 @@ INSTALLED_APPS = [
     "django.contrib.messages",
     "django.contrib.staticfiles",
     "phonenumber_field",
+    "tailwind",
+    "theme",
+    "widget_tweaks",
+    "slippers",
 ]
 
 MIDDLEWARE = [
@@ -112,3 +117,5 @@ AUTH_USER_MODEL = "accounts.CustomUser"
 
 from project.settings.django_all_auth import *
 from project.settings.django_phonenumber import *
+from project.settings.django_tailwind import *
+from project.settings.django_allauth_ui import *

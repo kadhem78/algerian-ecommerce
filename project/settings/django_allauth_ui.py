@@ -1,0 +1,1 @@
+ALLAUTH_UI_THEME = "lofi"
